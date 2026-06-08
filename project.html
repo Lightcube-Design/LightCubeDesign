@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Project details — Lightcube Design">
+  <title>Project | Lightcube Design</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="assets/images/logo-main.png" type="image/png">
+</head>
+<body>
+  <header class="site-header scrolled" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="LIGHTCUBE Design Home">
+        <img src="assets/images/logo-main.png" alt="LIGHTCUBE — Design | Digital | Strategy" class="logo-img" width="160" height="48">
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="works.html" class="active">Works</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="insights.html">Insights</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="project-main">
+    <section class="project-detail">
+      <div class="container">
+        <a href="works.html" class="project-back reveal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          Back to Works
+        </a>
+        <div class="project-header reveal">
+          <div class="project-header-left">
+            <h1 id="project-title">Loading...</h1>
+            <div class="project-meta">
+              <div class="project-meta-item">
+                <span class="meta-label">Project Type</span>
+                <span class="meta-value" id="project-type"></span>
+              </div>
+              <div class="project-meta-item">
+                <span class="meta-label">Date</span>
+                <span class="meta-value" id="project-date"></span>
+              </div>
+            </div>
+          </div>
+          <div class="project-header-right">
+            <p id="project-description"></p>
+          </div>
+        </div>
+      </div>
+      <div class="project-gallery reveal" id="project-gallery"></div>
+      <div class="container">
+        <div class="project-nav reveal" id="project-nav"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="project-not-found" class="project-not-found" hidden>
+    <div class="container" style="text-align: center; padding: 8rem 0;">
+      <h1>Project Not Found</h1>
+      <p style="color: var(--color-text-muted); margin: 1rem 0 2rem;">The project you're looking for doesn't exist.</p>
+      <a href="works.html" class="btn btn-primary">View All Works</a>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/images/logo-main.png" alt="LIGHTCUBE" class="footer-logo" width="120" height="36">
+        <span>©2026 Lightcube Design.</span>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="works.html">Works</a>
+        <a href="about.html">About</a>
+        <a href="insights.html">Insights</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/projects.js"></script>
+  <script src="js/project.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
