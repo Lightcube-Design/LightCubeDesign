@@ -73,7 +73,7 @@ Deploy to any static hosting:
 
 - **Netlify** — drag & drop the folder
 - **Vercel** — `vercel deploy`
-- **GitHub Pages** — push to a repo and enable Pages
+- **GitHub Pages** — live at [lightcube-design.github.io/LightCubeDesign](https://lightcube-design.github.io/LightCubeDesign/)
 - **Any web server** — upload files via FTP/SFTP
 
 ## License

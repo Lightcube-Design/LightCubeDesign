@@ -2,20 +2,24 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="description" content="Lightcube Design — Strategic branding, digital marketing and advertising agency in Pune, India.">
   <title>Home | Lightcube Design 2026</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
-  <link rel="icon" href="assets/images/logo-main.png" type="image/png">
+  <link rel="icon" href="assets/images/lightcube-logo.svg" type="image/svg+xml">
 </head>
 <body>
+  <div class="spotlight-bg" aria-hidden="true">
+    <div class="spotlight-bg__wash"></div>
+    <div class="spotlight-bg__beam-soft"></div>
+    <div class="spotlight-bg__beam"></div>
+    <div class="spotlight-bg__source"></div>
+  </div>
+  <div class="fireflies" id="fireflies" aria-hidden="true"></div>
   <header class="site-header" id="site-header">
     <div class="container header-inner">
       <a href="index.html" class="logo" aria-label="LIGHTCUBE Design Home">
-        <img src="assets/images/logo-main.png" alt="LIGHTCUBE — Design | Digital | Strategy" class="logo-img" width="160" height="48">
+        <img src="assets/images/lightcube-logo.svg" alt="LIGHTCUBE — Design | Digital | Strategy" class="logo-img" width="160" height="48">
       </a>
       <nav class="main-nav" id="main-nav" aria-label="Main navigation">
         <ul>
@@ -35,40 +39,42 @@
   <main>
     <!-- Hero -->
     <section class="hero" id="home">
-      <div class="hero-bg"></div>
-      <div class="hero-content reveal">
+      <div class="hero-content hero-animate">
         <div class="hero-text">
           <h1>
-            <span class="hero-line">Put Your Brand in the Spotlight:</span>
-            <span class="hero-line accent">Reimagine Your Marketing Journey With Us</span>
+            <span class="hero-line">Put Your Brand in the</span>
+            <span class="hero-line">Spotlight:</span>
+            <span class="hero-line accent">Reimagine Your</span>
+            <span class="hero-line accent">Marketing Journey</span>
+            <span class="hero-line accent">With Us</span>
           </h1>
         </div>
 
         <div class="hero-panel">
-          <div class="hero-panel-bg" aria-hidden="true"></div>
-          <div class="hero-sunburst" id="hero-sunburst" aria-hidden="true">
-            <svg class="sunburst-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-              <g class="sunburst-rays"></g>
-              <circle class="sunburst-center" cx="100" cy="100" r="28" fill="#8b8b8b"/>
-            </svg>
+          <div class="hero-panel-stage">
+            <img
+              src="assets/images/hero-artwork.png"
+              alt="Creative marketing professional with megaphone"
+              class="hero-panel-img"
+              width="818"
+              height="716"
+              loading="eager"
+            >
+            <nav class="hero-quick-links" aria-label="Quick links">
+              <a href="works.html" class="hero-quick-link">
+                <span>Projects</span>
+                <svg class="hero-link-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a href="insights.html" class="hero-quick-link">
+                <span>Insights</span>
+                <svg class="hero-link-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </nav>
           </div>
-          <div class="hero-panel-image">
-            <img src="assets/images/hero-artwork.png" alt="Creative marketing professional with megaphone" loading="eager">
-          </div>
-          <nav class="hero-quick-links" aria-label="Quick links">
-            <a href="works.html" class="hero-quick-link">
-              <span>Projects</span>
-              <svg class="hero-link-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
-            <a href="insights.html" class="hero-quick-link">
-              <span>Insights</span>
-              <svg class="hero-link-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
-          </nav>
         </div>
       </div>
 
@@ -133,9 +139,9 @@
       <div class="container journey-grid">
         <div class="journey-content reveal">
           <h3 class="section-subtitle">Our Journey</h3>
-          <p>At Lightcube Design, our journey began with a simple idea — to help businesses build strong brands through customized branding, digital marketing and advertising solutions that create a real impact in the market. As a creative and digital marketing agency, we focus on delivering strategies that help brands stand out and grow.</p>
-          <p>With over <strong>10+ years</strong> of industry experience, we have worked with businesses across various sectors, helping them grow through 360° branding, advertising, and performance-driven digital marketing services. Our approach combines creativity and strategy to build brands that are visible, memorable and result-oriented.</p>
-          <p>We are a small but highly dedicated team with right thinking and the right execution that support business growth, we love helping brands move forward with clarity, creativity and confidence.</p>
+          <p>At Lightcube Design, our journey began with a simple idea — to help businesses build strong brands through customized branding, digital marketing and advertising solutions that create a real impact in the market. <strong>As a creative and digital marketing agency, we focus on delivering strategies that help brands stand out and grow.</strong></p>
+          <p>With over <strong>10+ years</strong> of industry experience, we have worked with businesses across various sectors, helping them grow through <strong>360° branding, advertising, and performance-driven digital marketing services.</strong> Our approach combines creativity and strategy to build brands that are visible, memorable and result-oriented.</p>
+          <p>We are a small but <strong>highly dedicated team with right thinking and the right execution</strong> that support business growth, we love helping brands move forward with clarity, creativity and confidence.</p>
           <a href="about.html" class="btn btn-primary">Learn More About Us</a>
         </div>
         <div class="journey-stats reveal">
@@ -237,7 +243,12 @@
               <span class="solution-title">Lightcube Print Express</span>
               <span class="solution-toggle" aria-hidden="true"></span>
             </summary>
-            <p>Fast and reliable printing solutions for all your marketing needs, including brochures, company profiles, promotional materials and customized packaging for products delivered with quality and efficiency.</p>
+            <div class="solution-body solution-body--brand">
+              <div class="solution-brand-logo">
+                <img src="assets/images/lightcube-print-express.svg" alt="Lightcube Print Express" class="solution-logo">
+              </div>
+              <p>Fast and reliable printing solutions for all your marketing needs, including brochures, company profiles, promotional materials and customized packaging for products delivered with quality and efficiency.</p>
+            </div>
           </details>
           <details class="solution-item">
             <summary>
@@ -245,7 +256,12 @@
               <span class="solution-title">Lightcube Impact Max</span>
               <span class="solution-toggle" aria-hidden="true"></span>
             </summary>
-            <p>End-to-end advertising solutions across newspapers, hoardings and outdoor media to maximize your brand's visibility and reach the right audience at scale.</p>
+            <div class="solution-body solution-body--brand">
+              <div class="solution-brand-logo">
+                <img src="assets/images/lightcube-impact-max.svg" alt="Lightcube Impact Max" class="solution-logo">
+              </div>
+              <p>End-to-end advertising solutions across newspapers, hoardings and outdoor media to maximize your brand's visibility and reach the right audience at scale.</p>
+            </div>
           </details>
         </div>
       </div>
@@ -255,32 +271,24 @@
     <section class="collaborations section" id="collaborations">
       <div class="container">
         <h2 class="section-title reveal">Top Collaborations</h2>
-        <div class="collab-carousel reveal">
-          <button class="carousel-btn collab-prev" aria-label="Previous clients">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-          </button>
-          <div class="carousel-track-wrap collab-track-wrap">
-            <div class="collab-track" id="collab-track">
-              <div class="collab-brand"><img src="assets/images/collab-1.png" alt="Bank of Baroda" loading="lazy"></div>
-              <div class="collab-brand"><img src="assets/images/collab-2.png" alt="Prose" loading="lazy"></div>
-              <div class="collab-brand"><img src="assets/images/collab-05f52dbc.png" alt="FM Logistic" loading="lazy"></div>
-              <div class="collab-brand"><img src="assets/images/collab-150f34cd.png" alt="Pinnacle" loading="lazy"></div>
-              <div class="collab-brand"><img src="assets/images/collab-23ad875b.png" alt="Cara" loading="lazy"></div>
-              <div class="collab-brand"><img src="assets/images/collab-2dcf9392.png" alt="Vedic Village" loading="lazy"></div>
-              <div class="collab-brand"><img src="assets/images/collab-6eae78f8.png" alt="Mastpro" loading="lazy"></div>
-              <div class="collab-brand"><img src="assets/images/collab-8bcb422b.png" alt="Youthville" loading="lazy"></div>
-              <div class="collab-brand"><img src="assets/images/collab-b7dab307.png" alt="Khomane" loading="lazy"></div>
-              <div class="collab-brand"><img src="assets/images/collab-e069a26e.png" alt="Haldex Anand" loading="lazy"></div>
-              <div class="collab-brand"><img src="assets/images/collab-f1203f56.png" alt="Emerald" loading="lazy"></div>
-              <div class="collab-brand"><img src="assets/images/collab-f2878080.png" alt="Jayam Industries" loading="lazy"></div>
-              <div class="collab-brand"><img src="assets/images/collab-f423266e.png" alt="Teleaze" loading="lazy"></div>
-            </div>
+        <div class="collab-marquee reveal">
+          <div class="collab-track" id="collab-track">
+            <div class="collab-brand"><img src="assets/client-logos/bank-of-baroda.png" alt="Bank of Baroda" loading="lazy"></div>
+            <div class="collab-brand"><img src="assets/client-logos/prose.png" alt="Prose" loading="lazy"></div>
+            <div class="collab-brand"><img src="assets/client-logos/fm-logistic.png" alt="FM Logistic" loading="lazy"></div>
+            <div class="collab-brand"><img src="assets/client-logos/pinnacle.png" alt="Pinnacle" loading="lazy"></div>
+            <div class="collab-brand"><img src="assets/client-logos/cara.png" alt="Cara" loading="lazy"></div>
+            <div class="collab-brand"><img src="assets/client-logos/vedic-village.png" alt="Vedic Village" loading="lazy"></div>
+            <div class="collab-brand"><img src="assets/client-logos/mastpro.png" alt="Mastpro" loading="lazy"></div>
+            <div class="collab-brand"><img src="assets/client-logos/youthville.png" alt="Youthville" loading="lazy"></div>
+            <div class="collab-brand"><img src="assets/client-logos/khomane.png" alt="Khomane" loading="lazy"></div>
+            <div class="collab-brand"><img src="assets/client-logos/haldex-anand.png" alt="Haldex Anand" loading="lazy"></div>
+            <div class="collab-brand"><img src="assets/client-logos/emerald.png" alt="Emerald" loading="lazy"></div>
+            <div class="collab-brand"><img src="assets/client-logos/jayam-industries.png" alt="Jayam Industries" loading="lazy"></div>
+            <div class="collab-brand"><img src="assets/client-logos/teleaze.png" alt="Teleaze" loading="lazy"></div>
+            <div class="collab-brand"><img src="assets/client-logos/kohinoor.png" alt="Kohinoor" loading="lazy"></div>
           </div>
-          <button class="carousel-btn collab-next" aria-label="Next clients">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-          </button>
         </div>
-        <div class="carousel-dots" id="collab-dots"></div>
       </div>
     </section>
 
@@ -293,7 +301,7 @@
           <div class="contact-details">
             <div class="contact-item">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="2"/></svg>
-              <span>O 311, Spectra, Paud Road, Kothrud, Pune, Maharashtra, India 411 038</span>
+              <span>O-1, Pinnak Memories, Karve Rd, Kothrud, Pune, Maharashtra 411052</span>
             </div>
             <div class="contact-item">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 4h16v16H4z" stroke="currentColor" stroke-width="2"/><path d="M4 8l8 5 8-5" stroke="currentColor" stroke-width="2"/></svg>
@@ -301,11 +309,26 @@
             </div>
             <div class="contact-item">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2a1 1 0 011-.24 11.4 11.4 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.4 11.4 0 00.57 3.58 1 1 0 01-.24 1L6.6 10.8z" stroke="currentColor" stroke-width="2"/></svg>
-              <a href="tel:+912061096331">Tel: 020 610 963 31</a>
+              <a href="tel:+919511800632">+91 95118 00632</a>
             </div>
+          </div>
+          <div class="social-links">
+            <a href="https://www.instagram.com/meet.lightcube/" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/company/lightcube-design" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="2"/><path d="M8 11v6M8 8v.01M12 17v-4a2 2 0 014 0v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M8 11a2 2 0 014 0v6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </a>
+            <a href="https://www.facebook.com/lightcubedesignpune" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 8h2V5h-2c-2.2 0-4 1.8-4 4v2H8v3h2v6h3v-6h2.5l.5-3H13v-2c0-.6.4-1 1-1z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="https://wa.me/919511800632?text=Hi%20Lightcube%20Design%2C%20I%20would%20like%20to%20connect." class="social-link social-link--whatsapp" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
           </div>
         </div>
         <form class="contact-form reveal" id="contact-form" novalidate>
+          <input type="text" name="_honey" class="form-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
           <div class="form-row">
             <div class="form-group">
               <label for="first-name">First name</label>
@@ -334,7 +357,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <img src="assets/images/logo-main.png" alt="LIGHTCUBE" class="footer-logo" width="120" height="36">
+        <img src="assets/images/lightcube-logo.svg" alt="LIGHTCUBE" class="footer-logo" width="120" height="36">
         <span>©2026 Lightcube Design.</span>
       </div>
       <nav class="footer-nav" aria-label="Footer navigation">
@@ -347,7 +370,7 @@
     </div>
   </footer>
 
-  <script src="js/sunburst.js"></script>
+  <script src="js/form-config.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
