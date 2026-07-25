@@ -7,7 +7,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initStatCounters();
   initContactForm();
   initCollabMarquee();
-  initFireflies();
   initWhatsAppFloat();
 });
 
@@ -408,72 +407,4 @@ function initCollabMarquee() {
   });
 
   track.dataset.marqueeReady = 'true';
-}
-
-function initFireflies() {
-  const container = document.getElementById('fireflies');
-  if (!container) return;
-
-  const faces = ['front', 'back', 'right', 'left', 'top', 'bottom'];
-  const variants = ['', ' glass-cube--accent', ' glass-cube--warm'];
-  const count = window.innerWidth <= 480 ? 5 : window.innerWidth <= 768 ? 8 : 14;
-
-  for (let i = 0; i < count; i++) {
-    const size = 10 + Math.random() * 10;
-    const half = size / 2;
-    const driftDuration = 18 + Math.random() * 24;
-    const twinkleDuration = 3 + Math.random() * 5;
-    const spinDuration = 12 + Math.random() * 18;
-    const peakOpacity = 0.45 + Math.random() * 0.45;
-    const variant = variants[Math.floor(Math.random() * variants.length)];
-
-    const cube = document.createElement('div');
-    cube.className = `glass-cube${variant}`;
-
-    const body = document.createElement('div');
-    body.className = 'glass-cube__body';
-
-    faces.forEach((face) => {
-      const el = document.createElement('span');
-      el.className = `glass-cube__face glass-cube__face--${face}`;
-      body.appendChild(el);
-    });
-
-    cube.appendChild(body);
-
-    const randOffset = () => `${(Math.random() - 0.5) * (70 + Math.random() * 90)}px`;
-    const randDepth = () => `${(Math.random() - 0.5) * 60}px`;
-
-    const left = i < count * 0.55 ? Math.random() * 62 : 35 + Math.random() * 65;
-    const top = i < count * 0.55 ? Math.random() * 58 : 20 + Math.random() * 80;
-
-    cube.style.cssText = `
-      left: ${left}%;
-      top: ${top}%;
-      --cube-size: ${size}px;
-      --cube-half: ${half}px;
-      --cube-opacity: ${peakOpacity};
-      --drift-duration: ${driftDuration}s;
-      --twinkle-duration: ${twinkleDuration}s;
-      --spin-duration: ${spinDuration}s;
-      --drift-delay: ${-Math.random() * driftDuration}s;
-      --twinkle-delay: ${-Math.random() * twinkleDuration}s;
-      --spin-delay: ${-Math.random() * spinDuration}s;
-      --spin-x: ${20 + Math.random() * 40}deg;
-      --spin-z: ${Math.random() * 30}deg;
-      --tilt-x: ${-15 + Math.random() * 30}deg;
-      --tilt-y: ${-20 + Math.random() * 40}deg;
-      --x1: ${randOffset()};
-      --y1: ${randOffset()};
-      --z1: ${randDepth()};
-      --x2: ${randOffset()};
-      --y2: ${randOffset()};
-      --z2: ${randDepth()};
-      --x3: ${randOffset()};
-      --y3: ${randOffset()};
-      --z3: ${randDepth()};
-    `;
-
-    container.appendChild(cube);
-  }
 }
